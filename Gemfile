@@ -70,7 +70,7 @@ group :test do
   gem "selenium-webdriver"
 
   # RSpec testing tools
-  gem "shoulda-matchers", "~> 6.0"
+  gem "shoulda-matchers", "~> 7.0"
   gem "database_cleaner-active_record", "~> 2.1"
   gem "simplecov", require: false
   gem "rails-controller-testing"
